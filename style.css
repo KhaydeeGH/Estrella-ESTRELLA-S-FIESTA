@@ -59,7 +59,7 @@ h2 {
 header {
   background-color: #FFF4E3;
   border-bottom: 4px solid #B87E2D;
-  padding: 5px 324px;
+  padding: 0px 323.3px;
   text-align: center;
   position: fixed;
   
@@ -88,8 +88,8 @@ nav a {
 }
 
 nav a:hover {
-  color: #9F2F2B;
-  border-bottom: 3px solid #B87E2D;
+  color: #B87E2D;
+  border-bottom: 3px solid #9F2F2B;
 }
 
 .hero {
@@ -291,3 +291,12 @@ select:focus-visible {
 
 
 
+.spice {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: bold;
+  color: #FFFFFF;
+}

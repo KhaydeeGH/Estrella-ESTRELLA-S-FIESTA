@@ -97,7 +97,7 @@ nav a:hover {
   padding: 350px 50px;
   color: #FFF4E3;
   background-color: #284B37;
-  background-image: linear-gradient(rgba(9, 19, 13, 0.6), rgba(3, 19, 13, 0.6)), url("Logo.png");
+  background-image: linear-gradient(rgba(9, 19, 13, 0.6), rgba(3, 19, 13, 0.6)), url("Images/Logo.png");
   background-position: center;
   background-size: cover;
   align-items: center;
@@ -153,13 +153,44 @@ nav a:hover {
   justify-content: center;
 }
 
+.row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
 .card {
-  width: 200px;
-  background-color: #FFFFFF;
-  border-top: 6px solid #9F2F2B;
-  border-radius: 12px;
-  padding: 15px;  
-  text-align: center;
+  flex: 1 1 220px;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-sizing: border-box;
+  padding: 20px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: background-size 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.card:hover {
+  background-size: 120%;
+}
+
+.Tacos {
+  background-image: url("Images/Sisig Tacos.png");
+}
+
+.Quesadillas {
+  background-image: url("Images/Adobo Quesadillas.png");
+}
+
+.Lumpia {
+  background-image: url("Images/Lumpia Nachos Poster.png");
+}
+
+.Ube {
+  background-image: url("Images/Ube Desserts.png");
 }
 
 .price {

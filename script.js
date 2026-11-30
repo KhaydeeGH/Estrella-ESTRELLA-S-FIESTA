@@ -5,3 +5,11 @@ for (var i = 0; i < labels.length; i++) {
     labels[i].className = "spice spice-" + level;
     }
 }
+
+var topButton = document.createElement("button");
+topButton.className = "back-to-top";
+topButton.textContent = "Back to top";
+topButton.onclick = function () {
+  window.scrollTo(0, 0);
+};
+document.body.appendChild(topButton);

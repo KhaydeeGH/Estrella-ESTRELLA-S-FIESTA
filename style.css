@@ -300,6 +300,19 @@ select:focus-visible {
   font-weight: bold;
   color: #FFFFFF;
 }
+.spice-mild { background-color: #284B37; }
+.spice-medium { background-color: #B87E2D; color: #1F1F1F; }
+.spice-spicy { background-color: #9F2F2B; }
+
+
+
+.values { margin: 25px 0; }
+.values > h3 { text-align: center; font-size: 24px; }
+.value-card h3 { color: #9F2F2B; }
+
+
+
+
 
 
 .back-to-top {

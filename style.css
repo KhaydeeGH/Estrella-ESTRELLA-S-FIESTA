@@ -304,15 +304,48 @@ select:focus-visible {
 .spice-medium { background-color: #B87E2D; color: #1F1F1F; }
 .spice-spicy { background-color: #9F2F2B; }
 
-
-
 .values { margin: 25px 0; }
 .values > h3 { text-align: center; font-size: 24px; }
 .value-card h3 { color: #9F2F2B; }
 
+.photo:has(img) { padding: 0; overflow: hidden; }
+.photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
+.map-placeholder {
+  height: 160px;
+  background-color: #1E3829;
+  border: 2px dashed #B87E2D;
+  border-radius: 12px;
+  color: #FFF4E3;
+  text-align: center;
+  padding-top: 55px;
+  font-weight: bold;
+}
+.map-placeholder small { font-weight: normal; }
 
-
+.field-error {
+  margin: 4px 0 0;
+  color: #9F2F2B;
+  font-size: 14px;
+  font-weight: bold;
+}
+.contact-form [aria-invalid="true"] {
+  border-color: #9F2F2B;
+  background-color: #FFF0EE;
+}
+.form-message {
+  margin: 15px 0 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.form-message:empty { display: none; }
+.form-message.success { background-color: #284B37; color: #FFF4E3; }
+.form-message.error {
+  background-color: #FFFFFF;
+  color: #9F2F2B;
+  border: 2px solid #9F2F2B;
+}
 
 
 .back-to-top {

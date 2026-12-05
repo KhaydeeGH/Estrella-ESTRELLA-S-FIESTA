@@ -1,9 +1,9 @@
 var labels = document.querySelectorAll(".menu-box em");
 for (var i = 0; i < labels.length; i++) {
   var level = labels[i].textContent.trim().toLowerCase();
-    if (level == "mild" || level == "medium" || level == "spicy") {
+  if (level == "mild" || level == "medium" || level == "spicy") {
     labels[i].className = "spice spice-" + level;
-    }
+  }
 }
 
 var topButton = document.createElement("button");
@@ -14,17 +14,40 @@ topButton.onclick = function () {
 };
 document.body.appendChild(topButton);
 
-var navLinks = document.querySelectorAll("header nav a");
 window.onscroll = function () {
-    topButton.classList.toggle("show", window.scrollY > 500);
-    var current = navLinks[0];
-    for (var j = 0; j < navLinks.length; j++) {
-        var section = document.getElementById(navLinks[j].getAttribute("href").slice(1));
-        navLinks[j].classList.remove("active");
-        if (section && window.scrollY >= section.offsetTop - 150) {
-            current = navLinks[j];
-        }   
-    }
-     current.classList.add("active");
+  topButton.classList.toggle("show", window.scrollY > 500);
 };
-  
+
+var nav = document.querySelector("header nav");
+var menuButton = document.createElement("button");
+menuButton.className = "menu-toggle";
+menuButton.textContent = "Menu";
+nav.parentNode.insertBefore(menuButton, nav);
+
+menuButton.onclick = function () {
+  nav.classList.toggle("open");
+};
+nav.onclick = function () {
+  nav.classList.remove("open");
+};
+
+var form = document.querySelector(".contact-form");
+var message = document.getElementById("form-message");
+
+form.onsubmit = function (event) {
+  event.preventDefault();
+
+  var name = document.getElementById("name").value.trim();
+  var items = document.getElementById("items").value.trim();
+  var quantity = Number(document.getElementById("quantity").value);
+  var method = document.getElementById("method").value;
+
+  if (name === "" || items === "" || quantity < 1 || method === "") {
+    message.className = "form-message error";
+    message.textContent = "Please fill in your name, items, quantity, and contact method.";
+  } else {
+    message.className = "form-message success";
+    message.textContent = "Thank you, " + name + "! Your inquiry was received (demo only).";
+    form.reset();
+  }
+};

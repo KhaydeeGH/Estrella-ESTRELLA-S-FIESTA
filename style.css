@@ -199,6 +199,23 @@ nav a:hover {
   color: #9F2F2B;
 }
 
+
+.dish-photo {
+  display: block;
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #B87E2D;
+  margin-bottom: 8px;
+  transition: transform 0.3s;
+}
+
+.dish-photo:hover {
+  transform: scale(1.04);
+}
+
+
 .menu-box {
   width: 250px;
   background-color: #FFF4E3;
@@ -228,6 +245,14 @@ nav a:hover {
   padding-top: 60px;
   font-weight: bold;
 }
+
+.gallery-photo {
+  width: 275px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
 
 .contact-info,
 .contact-form {
@@ -338,7 +363,7 @@ select:focus-visible {
 .values { margin: 25px 0; }
 .values > h3 { text-align: center; font-size: 24px; }
 .value-card h3 { color: #9F2F2B; }
-
+.value-card p { color: #284B37; }
 .photo:has(img) { padding: 0; overflow: hidden; }
 .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 

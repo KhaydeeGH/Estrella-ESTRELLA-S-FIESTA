@@ -555,3 +555,25 @@ select:focus-visible {
     border-bottom: 1px dashed #B87E2D;
   }
 }
+
+
+.gallery-photo {
+  width: 275px;
+  height: auto;
+  max-width: 100%;
+}
+
+.Tacos,
+.Quesadillas,
+.Lumpia,
+.Ube {
+  background-size: contain;
+  background-color: #FFF4E3;
+}
+
+.Tacos:hover,
+.Quesadillas:hover,
+.Lumpia:hover,
+.Ube:hover {
+  background-size: 110%;
+}

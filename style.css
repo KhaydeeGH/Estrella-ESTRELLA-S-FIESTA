@@ -97,7 +97,7 @@ nav a:hover {
   padding: 350px 50px;
   color: #FFF4E3;
   background-color: #284B37;
-  background-image: linear-gradient(rgba(9, 19, 13, 0.6), rgba(3, 19, 13, 0.6)), url("Images/Logo.png");
+  background-image: linear-gradient(rgba(9, 19, 13, 0.80), rgba(3, 19, 13, 0.80)), url("Images/Logo.png");
   background-position: center;
   background-size: cover;
   align-items: center;

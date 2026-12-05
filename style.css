@@ -465,7 +465,6 @@ select:focus-visible {
 
 
 @media (max-width: 800px) {
-
   header {
     position: sticky;
     top: 0;
@@ -518,5 +517,41 @@ select:focus-visible {
   .contact-form button,
   .back-to-top {
     min-height: 44px;
+  }
+}
+
+.menu-toggle {
+  display: none;
+}
+
+
+
+@media (max-width: 800px) {
+  .menu-toggle {
+    display: inline-block;
+    margin: 6px 0;
+    padding: 10px 20px;
+    min-height: 44px;
+    background-color: #9F2F2B;
+    color: #FFF4E3;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+  }
+
+  header nav {
+    display: none;
+  }
+
+  header nav.open {
+    display: block;
+  }
+
+  header nav a {
+    display: block;
+    margin: 0;
+    border-bottom: 1px dashed #B87E2D;
   }
 }

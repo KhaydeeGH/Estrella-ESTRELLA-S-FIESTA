@@ -161,14 +161,13 @@ nav a:hover {
 
 .card {
   flex: 1 1 220px;
-  height: 200px;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   box-sizing: border-box;
   padding: 20px;
   border-radius: 8px;
-  color: white;
+  color: #284B37;
   cursor: pointer;
   transition: background-size 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
@@ -192,6 +191,14 @@ nav a:hover {
 .Ube {
   background-image: url("Images/Ube Desserts.png");
 }
+
+.Tacos,
+.Quesadillas,
+.Lumpia,
+.Ube {
+  height: 200px;
+}
+
 
 .price {
   font-size: 24px;
@@ -246,6 +253,30 @@ nav a:hover {
   font-weight: bold;
 }
 
+
+.promo-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 5px 0;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.promo-photo:hover {
+  transform: scale(1.1);
+}
+
+.promo-photo + h3 {
+  margin-top: 0;
+}
+
+.promo-photo:hover {
+  transform: scale(1.1);
+}
+
+
+
 .gallery-photo {
   width: 275px;
   height: 200px;
@@ -258,6 +289,8 @@ nav a:hover {
 .contact-form {
   width: 400px;
 }
+
+
 
 .contact-form {
   background-color: #FFF4E3;
@@ -423,3 +456,9 @@ select:focus-visible {
 }
 .back-to-top.show { opacity: 1; visibility: visible; }
 .back-to-top:hover { background-color: #7E2320; }
+
+
+#promotions .card {
+  flex: 0 1 326px;
+  cursor: default;
+}
